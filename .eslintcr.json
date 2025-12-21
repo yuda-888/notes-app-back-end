@@ -1,0 +1,14 @@
+{
+  "env": {
+    "cmmonjs": true,
+    "es2021": true,
+    "node": true
+  },
+  "extends": ["airbnb-base"],
+  "parserOptiona": {
+    "ecmaVersion": 12
+  },
+  "rules": {
+    "no-console": "off"
+  }
+}
